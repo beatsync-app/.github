@@ -23,7 +23,7 @@ Source repositories are private.
 ### Links
 
 - **[Install for Chrome](https://chromewebstore.google.com/detail/beatsync-for-youtube/hopoaneghdaookodmpfldiiahmfjkaaj)**
-- [beatsync-web.vercel.app](https://beatsync-web.vercel.app)
-- [Privacy policy](https://beatsync-web.vercel.app/privacy)
+- [beatsync.org](https://beatsync.org)
+- [Privacy policy](https://beatsync.org/privacy)
 
 Sections, loops, the song library, and WAV export are free and need no sign-in.
